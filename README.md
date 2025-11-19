@@ -264,4 +264,3 @@ Key concepts demonstrated:
 
 ---
 
-**Built with Vue 3 + TypeScript + ❤️**
